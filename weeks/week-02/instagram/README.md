@@ -13,6 +13,14 @@
 - **Ana döngü:** Paylaş → etkileşim al → bildirimle dön → akışta gez.
 - **Gelir modeli:** Akış içi reklam (ekranlarda sponsorlu içerik görülüyor).
 
+## Videodan notlar
+
+- Herkesin bildiği bir uygulama; burada ekranlardan çok akışlara bakmak öğretici.
+- Onboarding sade: bir karşılama ekranı eklenmiş ama fazla uzatılmamış.
+- Yorum tarafı zengin: genişleyen alt sayfa, emoji satırı, GIF, mention, yanıt ve düzenleme.
+- Yorum silmede Undo var; çoğu yerde silme yapılıyor ama geri alma yapılmıyor.
+- Öneri: birkaç arkadaş toplanıp akışları tek tek inceleyin. Bitmiş bir uygulamadan referans almak çok değerli.
+
 ## Önemli akışlar
 
 1. **[Yorum silmede Undo](https://mobbin.com/flows/4e1c7639-4e86-4515-9394-e571a9c94290)**: Silme menüsü overlay açılır, altta toast ile geri alma sunulur. Birçok uygulamada silme var, geri alma yok.

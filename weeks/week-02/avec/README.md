@@ -13,6 +13,14 @@
 - **Ana döngü:** Kartı gör → kaydır (Later / Done) → gerekirse sesle yanıtla.
 - **Gelir modeli:** AI özellikleri üzerinden gelir (tahmin; videoda fiyat ekranı incelenmedi).
 
+## Videodan notlar
+
+- Gmail için ses öncelikli e-posta; mailleri alışılmışın dışında, daha esnek yönetme imkanı.
+- AI asistan bağlanmış; uygulama simgesi, kaydırma yönü ve koyu tema gibi kişiselleştirmeler var.
+- Later / Done kaydırma hareketi, kart yapısı ve alt bardaki yönetim paneli güzel düşünülmüş.
+- Sesli uygulamalar popüler; benzeri ya da farklı bir çözüm Türkiye'de de iş yapabilir.
+- Mail hesabı bağlandığı için veri güvenliği önemli bir soru. Girişte yalnızca Google görülüyor.
+
 ## Önemli akışlar
 
 1. **[Sesle e-posta yazma](https://mobbin.com/apps/avec-ios-b416fbbe-fcfb-4307-9526-4fb670cacd86/1dfb988a-363a-5d9a-a6b9-30222bcc42b3/flows)**: Basılı tutup anlat, uygulama metni üretsin. Sesli uygulamalar popüler.

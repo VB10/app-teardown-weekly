@@ -13,6 +13,14 @@
 - **Ana döngü:** Test çöz → sonucu gör → karşılaştır / paylaş → davet et → yeni içerik açılsın.
 - **Gelir modeli:** Dimensional Plus aboneliği.
 
+## Videodan notlar
+
+- Kişilik testi ve astroloji tarzı başlıklar popüler, çok indirilen uygulamalar.
+- İlk bakışta biraz karışık gelebilir; kendine özgü bir tema ve yapı kurulmuş.
+- Testler sonunda sonuç çıkarılıyor, diğer kullanıcılarla karşılaştırma ve paylaşım var.
+- Davet ödülleri ve seviyelerle oyunlaştırma kullanıcıyı içeride tutmak için güzel kullanılmış.
+- Hiç bilmediğin bir alanda bile akışları yapay zekaya analiz ettirip ürün fikri çıkarabilirsin.
+
 ## Önemli akışlar
 
 1. **[Davet ödül seviyeleri](https://mobbin.com/flows/dae1f6aa-2e8d-4b32-896e-739511c612f1)**: Davet ettikçe seviye açılıyor; kullanıcıyı içeride tutan oyunlaştırma.

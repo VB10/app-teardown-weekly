@@ -13,6 +13,14 @@
 - **Ana döngü:** Ara → araç detayı → rezervasyon → doğrulama → teslim al.
 - **Gelir modeli:** Kiralama işlemi üzerinden gelir (komisyon modeli tahmindir).
 
+## Videodan notlar
+
+- 2018'den 2026'ya karşılama ekranı çok daha profesyonel hale gelmiş.
+- Bildirim izni doğrudan sorulmuyor: önce açıklama ekranı ve "Later" butonu.
+- Araç detayı dolu dolu; devam butonu sabit, fiyat dökümü baştan görülebiliyor.
+- Önce ödeme alınıyor, telefon ve ehliyet sonraki adımlara kalıyor. Bazı uygulamalar tersini yapıyor.
+- Renk ve tasarım seti tutarlı. Araç kiralama için bitmiş ve güzel bir referans.
+
 ## Önemli akışlar
 
 1. **[Önce ödeme, sonra doğrulama](https://mobbin.com/flows/695f8736-f48e-4331-a4ec-08c05b06f087)**: Ödeme tamamlanınca telefon ve ehliyet 'Next steps' listesine son tarihle yazılıyor.
