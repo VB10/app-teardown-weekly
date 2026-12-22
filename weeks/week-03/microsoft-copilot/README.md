@@ -6,7 +6,7 @@
 
 <img src="cover.png" alt="Microsoft Copilot" width="260" />
 
-**[Mobbin'de tüm akışlar ↗](https://mobbin.com/apps/microsoft-copilot-ios-41112141-1baa-4daf-95a2-f4ae8c6a6753/490171d8-32b1-4784-94e9-a78ea9b12270/flows)** · **Detaylı anlatım:** Yakında
+**[Mobbin'de tüm akışlar ↗](https://mobbin.com/apps/microsoft-copilot-ios-41112141-1baa-4daf-95a2-f4ae8c6a6753/490171d8-32b1-4784-94e9-a78ea9b12270/flows)** · **Detaylı anlatım:** [YouTube ↗](https://youtu.be/Dg1B-qeZXT8)
 
 - **Ne yapıyor:** Microsoft'un AI sohbet asistanı: metin ve sesle soru, görev otomasyonu ve not defterleri.
 - **Kimin için:** Microsoft hesabı kullanan bireysel ve kurumsal kullanıcılar.

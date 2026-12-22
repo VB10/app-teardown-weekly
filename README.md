@@ -14,7 +14,7 @@ Her hafta gerçek mobil uygulamaların akışlarını inceliyoruz: kısa özet v
 
 | Hafta | Uygulamalar | Video |
 | :--- | :--- | :--- |
-| [Hafta 3](weeks/week-03/README.md) | [Canva](weeks/week-03/canva/README.md), [Microsoft Copilot](weeks/week-03/microsoft-copilot/README.md), [Popcorn](weeks/week-03/popcorn/README.md) | Yakında |
+| [Hafta 3](weeks/week-03/README.md) | [Canva](weeks/week-03/canva/README.md), [Microsoft Copilot](weeks/week-03/microsoft-copilot/README.md), [Popcorn](weeks/week-03/popcorn/README.md) | [YouTube ↗](https://youtu.be/Dg1B-qeZXT8) |
 | [Hafta 2](weeks/week-02/README.md) | [Avec](weeks/week-02/avec/README.md), [Dimensional](weeks/week-02/dimensional/README.md), [Instagram](weeks/week-02/instagram/README.md), [Turo](weeks/week-02/turo/README.md) | Yakında |
 | [Hafta 1](weeks/week-01/README.md) | [AllTrails](weeks/week-01/alltrails/README.md), [Muse](weeks/week-01/muse/README.md), [stoic.](weeks/week-01/stoic/README.md) | Yakında |
 

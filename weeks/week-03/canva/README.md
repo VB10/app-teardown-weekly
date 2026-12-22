@@ -6,7 +6,7 @@
 
 <img src="cover.png" alt="Canva" width="260" />
 
-**[Mobbin'de tüm akışlar ↗](https://mobbin.com/apps/canva-ios-19609d62-ba5a-47b4-8a0c-11ebd55972a7/7f4592b4-5eb4-4340-b42c-b47633f2085d/flows)** · **Detaylı anlatım:** Yakında
+**[Mobbin'de tüm akışlar ↗](https://mobbin.com/apps/canva-ios-19609d62-ba5a-47b4-8a0c-11ebd55972a7/7f4592b4-5eb4-4340-b42c-b47633f2085d/flows)** · **Detaylı anlatım:** [YouTube ↗](https://youtu.be/Dg1B-qeZXT8)
 
 - **Ne yapıyor:** Tasarım, fotoğraf ve video düzenleme uygulaması: hazır şablonlar, mobil editör ve AI araçları.
 - **Kimin için:** Sosyal medya içeriği ve hızlı tasarım üreten kullanıcılar ve ekipler.

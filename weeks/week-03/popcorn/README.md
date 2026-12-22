@@ -6,7 +6,7 @@
 
 <img src="cover.png" alt="Popcorn" width="260" />
 
-**[Mobbin'de tüm akışlar ↗](https://mobbin.com/apps/popcorn-ios-183c2f86-94e1-454b-a1ca-3837f60ce31b/697acfa4-4a7f-4611-a50c-716343c730b5/flows)** · **Detaylı anlatım:** Yakında
+**[Mobbin'de tüm akışlar ↗](https://mobbin.com/apps/popcorn-ios-183c2f86-94e1-454b-a1ca-3837f60ce31b/697acfa4-4a7f-4611-a50c-716343c730b5/flows)** · **Detaylı anlatım:** [YouTube ↗](https://youtu.be/Dg1B-qeZXT8)
 
 - **Ne yapıyor:** eSIM tabanlı küresel telefon hattı: hat ve cihaz yönetimi, arama ekranı ve gelen arama asistanı.
 - **Kimin için:** Seyahat eden ve birden fazla ülkede hat kullanan kişiler.
